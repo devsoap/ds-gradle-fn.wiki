@@ -6,7 +6,7 @@ Now lets create a new project:
 In a terminal create a new folder and in that folder create a *build.gradle* file with the following contents:
 ```
 plugins {
-  id 'com.devsoap.fn' version '0.1.6'
+  id 'com.devsoap.fn' version '0.1.7'
 }
 
 version = '1.0.0'
