@@ -1,1 +1,0 @@
-FN Gradle Plugin is developed and maintained by [johndevs](https://github.com/johndevs/)@[devsoap Inc.](https://devsoap.com) Copyright &#169; 2018-2019
